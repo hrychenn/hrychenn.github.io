@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Henry Chen — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <span class="nav-logo">henry.chen</span>
+    <ul class="nav-links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="menu">&#9776;</button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <p class="hero-greeting">// hello, world</p>
+      <h1 class="hero-name">Henry Chen</h1>
+      <p class="hero-tagline" id="typewriter"></p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="https://www.linkedin.com/in/henry-cy-chen/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+        <a href="mailto:hrychen@umich.edu" class="btn btn-ghost">Email</a>
+      </div>
+    </div>
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <h2 class="section-title"><span class="accent">#</span> About</h2>
+      <div class="about-layout">
+        <div class="about-text">
+          <p>
+            I'm a Data Science student at the <strong>University of Michigan</strong> (B.S., Minor in Economics, expected May 2026)
+            with a focus on building full-stack systems that sit at the intersection of software engineering and data.
+          </p>
+          <p>
+            I've shipped production software at UMich ITS, the Michigan Institute for Data and AI in Society, and
+            Blueprints for Pangaea — spanning risk monitoring platforms, data pipelines, and real-time inventory systems.
+          </p>
+          <p>
+            Outside of work I'm a core member of <strong>Michigan Hackers</strong> and a brother of
+            <strong>Sigma Eta Pi</strong>, UMich's professional entrepreneurship fraternity.
+          </p>
+        </div>
+        <div class="about-education">
+          <div class="edu-card">
+            <span class="edu-icon">🎓</span>
+            <div>
+              <p class="edu-school">University of Michigan — Ann Arbor</p>
+              <p class="edu-degree">B.S. Data Science · Minor in Economics</p>
+              <p class="edu-date">Expected May 2026</p>
+              <p class="edu-courses">DSA · Web & DB Systems · Machine Learning · Computer Pragmatics</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-inner">
+      <h2 class="section-title"><span class="accent">#</span> Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Languages</h3>
+          <ul class="skill-list">
+            <li>Python</li>
+            <li>C / C++</li>
+            <li>SQL</li>
+            <li>TypeScript</li>
+            <li>HTML / CSS</li>
+            <li>R</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Frameworks</h3>
+          <ul class="skill-list">
+            <li>FastAPI</li>
+            <li>React</li>
+            <li>Next.js</li>
+            <li>Django</li>
+            <li>Flask</li>
+            <li>Streamlit</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Data & ML</h3>
+          <ul class="skill-list">
+            <li>PyTorch</li>
+            <li>Pandas</li>
+            <li>NumPy</li>
+            <li>Scikit-learn</li>
+            <li>Matplotlib</li>
+            <li>Seaborn</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Tools</h3>
+          <ul class="skill-list">
+            <li>Docker</li>
+            <li>Git / GitHub Actions</li>
+            <li>PostgreSQL + pgvector</li>
+            <li>Linux</li>
+            <li>pytest</li>
+            <li>Jira</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-inner">
+      <h2 class="section-title"><span class="accent">#</span> Projects</h2>
+      <div class="projects-grid">
+
+        <!-- TripSignal -->
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">✈</span>
+            <div class="project-links">
+              <a href="https://github.com/hrychenn/TripSignal" target="_blank" rel="noopener" class="icon-link" title="GitHub" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">TripSignal</h3>
+          <p class="project-desc">
+            A full-stack travel intelligence app that turns natural-language searches into real-time airport delay insights.
+            Gathers live airport data, extracts delay signals, and surfaces evidence-backed results with caching and fallback handling.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Next.js</span>
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">Python</span>
+            <span class="tag">TinyFish API</span>
+          </div>
+          <span class="project-date">Apr 2026</span>
+        </div>
+
+        <!-- SpecLink -->
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">🔗</span>
+            <div class="project-links">
+              <a href="https://github.com/hrychenn/SpecLink" target="_blank" rel="noopener" class="icon-link" title="GitHub" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">SpecLink</h3>
+          <p class="project-desc">
+            Spec-to-code traceability for students. Upload a project spec and your source code — SpecLink uses vector embeddings
+            and cosine similarity to show which parts of your code implement which requirements, what's partially done, and what's missing.
+          </p>
+          <div class="project-tags">
+            <span class="tag">FastAPI</span>
+            <span class="tag">React + Vite</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">pgvector</span>
+            <span class="tag">Gemini</span>
+            <span class="tag">JWT</span>
+            <span class="tag">Tailwind</span>
+          </div>
+          <span class="project-date">2025</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner contact-inner">
+      <h2 class="section-title"><span class="accent">#</span> Contact</h2>
+      <p class="contact-sub">I'm open to internships, new-grad roles, and interesting projects. Let's talk.</p>
+      <div class="contact-links">
+        <a href="mailto:hrychen@umich.edu" class="contact-item">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
+          hrychen@umich.edu
+        </a>
+        <a href="https://www.linkedin.com/in/henry-cy-chen/" target="_blank" rel="noopener" class="contact-item">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          linkedin.com/in/henry-cy-chen
+        </a>
+        <a href="https://github.com/hrychenn" target="_blank" rel="noopener" class="contact-item">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          github.com/hrychenn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Built with HTML · CSS · JS &nbsp;·&nbsp; Henry Chen © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
